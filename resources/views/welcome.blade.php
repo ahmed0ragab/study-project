@@ -1,24 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ $title ?? 'TALL Stack 2026' }}</title>
+    <title>{{ $title ?? 'link shortner' }}</title>
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
-    
-    @livewireStyles
+
 </head>
-<body class="bg-slate-50 font-sans antialiased">
-    
-    <nav class="bg-white border-b border-slate-200 p-4">
-        <h1 class="text-xl font-bold text-indigo-600">My TALL App</h1>
-    </nav>
 
-    <main class="max-w-4xl mx-auto py-10 px-4">
-        <livewire:post.create />
-    </main>
+<body>
+    <div class="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-6">
 
-    @livewireScripts
+        <livewire:link-shortner />
+
+        <p class="mt-8 text-slate-400 text-sm">created by ahmed ragab</p>
+    </div>
 </body>
+
 </html>
