@@ -7,16 +7,17 @@
     <title>{{ $title ?? 'link shortner' }}</title>
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
-
+@livewireStyles
 </head>
 
 <body>
     <div class="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-6">
 
-        <livewire:link-shortner />
+      {{$slot}}
 
         <p class="mt-8 text-slate-400 text-sm">created by ahmed ragab</p>
     </div>
+    @livewireScripts
 </body>
 
 </html>
